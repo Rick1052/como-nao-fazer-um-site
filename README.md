@@ -3,6 +3,21 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
+## Firebase (opcional)
+
+Crie um arquivo `.env.local` na raiz com as chaves do Firebase:
+
+```
+REACT_APP_FIREBASE_API_KEY=...
+REACT_APP_FIREBASE_AUTH_DOMAIN=...
+REACT_APP_FIREBASE_PROJECT_ID=...
+REACT_APP_FIREBASE_STORAGE_BUCKET=...
+REACT_APP_FIREBASE_MESSAGING_SENDER_ID=...
+REACT_APP_FIREBASE_APP_ID=...
+```
+
+Depois, configure o Firestore no console do Firebase e habilite regras adequadas de segurança.
+
 
 In the project directory, you can run:
 
